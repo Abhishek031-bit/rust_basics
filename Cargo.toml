@@ -1,0 +1,187 @@
+[package]
+name = "rust_exercises"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "celsius_to_fahrenheit"
+path = "src/celsius_to_fahrenheit.rs"
+
+[[bin]]
+name = "sum_digits"
+path = "src/sum_digits.rs"
+
+[[bin]]
+name = "area_circumference"
+path = "src/area_circumference.rs"
+
+[[bin]]
+name = "factorial"
+path = "src/factorial.rs"
+
+[[bin]]
+name = "fibonacci"
+path = "src/fibonacci.rs"
+
+[[bin]]
+name = "pg224_6"
+path = "src/pg224_6.rs"
+
+[[bin]]
+name = "pg224_7"
+path = "src/pg224_7.rs"
+
+[[bin]]
+name = "pg224_8"
+path = "src/pg224_8.rs"
+
+[[bin]]
+name = "pg224_9"
+path = "src/pg224_9.rs"
+
+[[bin]]
+name = "pg224_10"
+path = "src/pg224_10.rs"
+
+[[bin]]
+name = "pg224_11"
+path = "src/pg224_11.rs"
+
+[[bin]]
+name = "perfect"
+path = "src/perfect.rs"
+
+[[bin]]
+name = "pg305_1"
+path = "src/pg305_1.rs"
+
+[[bin]]
+name = "pg305_2"
+path = "src/pg305_2.rs"
+
+[[bin]]
+name = "pg305_3"
+path = "src/pg305_3.rs"
+
+[[bin]]
+name = "pg305_4"
+path = "src/pg305_4.rs"
+
+[[bin]]
+name = "pg305_5"
+path = "src/pg305_5.rs"
+
+[[bin]]
+name = "pg306_6"
+path = "src/pg306_6.rs"
+
+[[bin]]
+name = "pg306_7"
+path = "src/pg306_7.rs"
+
+[[bin]]
+name = "pg306_8"
+path = "src/pg306_8.rs"
+
+[[bin]]
+name = "pg306_10"
+path = "src/pg306_10.rs"
+
+[[bin]]
+name = "pg448_15"
+path = "src/pg448_15.rs"
+
+[[bin]]
+name = "pg450_16"
+path = "src/pg450_16.rs"
+
+[[bin]]
+name = "pg451_17"
+path = "src/pg451_17.rs"
+
+[[bin]]
+name = "pg311_20"
+path = "src/pg311_20.rs"
+
+[[bin]]
+name = "pg310_19"
+path = "src/pg310_19.rs"
+
+[[bin]]
+name = "maxsum_subarray"
+path = "src/maxsum_subarray.rs"
+
+[[bin]]
+name = "sliding_window_maximum"
+path = "src/sliding_window_maximum.rs"
+
+[[bin]]
+name = "coin_change"
+path = "src/coin_change.rs"
+
+[[bin]]
+name = "pg358_1"
+path = "src/pg358_1.rs"
+
+[[bin]]
+name = "pg358_2"
+path = "src/pg358_2.rs"
+
+[[bin]]
+name = "pg358_3"
+path = "src/pg358_3.rs"
+
+[[bin]]
+name = "pg358_4"
+path = "src/pg358_4.rs"
+
+[[bin]]
+name = "pg358_5"
+path = "src/pg358_5.rs"
+
+[[bin]]
+name = "pg358_7"
+path = "src/pg358_7.rs"
+
+[[bin]]
+name = "pg359_13"
+path = "src/pg359_13.rs"
+
+[[bin]]
+name = "pg359_15"
+path = "src/pg359_15.rs"
+
+[[bin]]
+name = "pg426_1"
+path = "src/pg426_1.rs"
+
+[[bin]]
+name = "pg310_18"
+path = "src/pg310_18.rs"
+
+[[bin]]
+name = "kth_largest_element"
+path = "src/kth_largest_element.rs"
+
+[[bin]]
+name = "pg360_21"
+path = "src/pg360_21.rs"
+
+[[bin]]
+name = "pg361_24"
+path = "src/pg361_24.rs"
+
+[[bin]]
+name = "pg360_22"
+path = "src/pg360_22.rs"
+
+[[bin]]
+name = "pg431_6"
+path = "src/pg431_6.rs"
+
+[[bin]]
+name = "pg439_10"
+path = "src/pg439_10.rs"
+
+[dependencies]
+python = "0.1.1"

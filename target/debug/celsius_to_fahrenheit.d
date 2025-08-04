@@ -1,0 +1,1 @@
+C:\Users\ag332\OneDrive\Desktop\Nuclear\ Launch\ Codes\rust_exercises\target\debug\celsius_to_fahrenheit.exe: C:\Users\ag332\OneDrive\Desktop\Nuclear\ Launch\ Codes\rust_exercises\src\celsius_to_fahrenheit.rs
