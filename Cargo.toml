@@ -184,4 +184,3 @@ name = "pg439_10"
 path = "src/pg439_10.rs"
 
 [dependencies]
-python = "0.1.1"

@@ -3,14 +3,5 @@
 version = 4
 
 [[package]]
-name = "python"
-version = "0.1.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1a1bd0b4f1b188311ab1932225bf543ffd8b3e9793ca9e2b0cd2c919627174a5"
-
-[[package]]
 name = "rust_exercises"
 version = "0.1.0"
-dependencies = [
- "python",
-]
