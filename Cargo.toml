@@ -183,4 +183,8 @@ path = "src/pg431_6.rs"
 name = "pg439_10"
 path = "src/pg439_10.rs"
 
+[[bin]]
+name = "connect_n_ropes"
+path = "src/connect_n_ropes.rs"
+
 [dependencies]
