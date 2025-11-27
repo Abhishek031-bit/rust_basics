@@ -8,7 +8,7 @@ fn main() {
         .read_line(&mut celsius)
         .expect("Failed to read line");
     let celsius: f32 = celsius.trim().parse().unwrap_or_default();
-    let fahrenheit: f32 = (9 as f32 * celsius) / 5 as f32 + 32 as f32;
+    let fahrenheit = (celsius * 1.8) + 32.0;
     println!("Celsius:    {}", celsius);
     println!("Fahrenheit: {}", fahrenheit);
 }

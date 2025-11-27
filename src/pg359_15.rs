@@ -26,5 +26,5 @@ fn main() {
         let len = new_word.len();
         map.insert(new_word, len);
     }
-    let mut vec: Vec<()>;
+    let mut _vec: Vec<()>;
 }

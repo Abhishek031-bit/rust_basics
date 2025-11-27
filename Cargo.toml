@@ -187,4 +187,52 @@ path = "src/pg439_10.rs"
 name = "connect_n_ropes"
 path = "src/connect_n_ropes.rs"
 
+[[bin]]
+name = "smith_number"
+path = "src/smith_number.rs"
+
+[[bin]]
+name = "pg335_4"
+path = "src/pg335_4.rs"
+
+[[bin]]
+name = "pg455_1"
+path = "src/pg455_1.rs"
+
+[[bin]]
+name = "pg455_2"
+path = "src/pg455_2.rs"
+
+[[bin]]
+name = "pg259_1"
+path = "src/pg259_1.rs"
+
+[[bin]]
+name = "pg259_2"
+path = "src/pg259_2.rs"
+
+[[bin]]
+name = "pg260_3"
+path = "src/pg260_3.rs"
+
+[[bin]]
+name = "pg260_4"
+path = "src/pg260_4.rs"
+
+[[bin]]
+name = "pg260_5"
+path = "src/pg260_5.rs"
+
+[[bin]]
+name = "pg260_6"
+path = "src/pg260_6.rs"
+
+[[bin]]
+name = "pg260_9"
+path = "src/pg260_9.rs"
+
+[[bin]]
+name = "pg264_15"
+path = "src/pg264_15.rs"
+
 [dependencies]
